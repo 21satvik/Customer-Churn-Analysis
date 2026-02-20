@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+.env
+venv/
+env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (keep processed, ignore any sensitive raw additions)
+# data/raw/  ← uncomment if you don't want to commit raw data
+
+# Models (optional — comment out if you want to commit saved models)
+# models/*.pkl
